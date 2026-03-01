@@ -1,0 +1,210 @@
+{
+  "projectType": "api-service",
+  "projectName": "Apache Fineract",
+  "projectDescription": "Open-source core banking platform for financial services",
+  "theme": "linden",
+  "primaryColor": "#1A73E8",
+  "lightColor": "#4A90E2",
+  "darkColor": "#0D47A1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/modules",
+              "architecture/technology-stack",
+              "architecture/design-principles",
+              "architecture/business-date",
+              "architecture/batch-jobs"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/client-management",
+              "features/loan-products",
+              "features/savings-accounts",
+              "features/accounting",
+              "features/reporting",
+              "features/loan-origination"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "features/advanced-payment-allocation",
+              "features/progressive-loans",
+              "features/loan-charges",
+              "features/re-amortization",
+              "features/delinquency-management"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/prerequisites",
+              "deployment/local-development",
+              "deployment/docker",
+              "deployment/kubernetes",
+              "deployment/production"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/database",
+              "configuration/connection-pool",
+              "configuration/message-broker",
+              "configuration/environment-variables"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/overview",
+              "security/authentication",
+              "security/authorization",
+              "security/best-practices"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/getting-started",
+              "development/building",
+              "development/testing",
+              "development/custom-modules",
+              "development/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication",
+              "api/rate-limits",
+              "api/errors"
+            ]
+          },
+          {
+            "group": "Clients",
+            "pages": [
+              "api/clients/overview",
+              "api/clients/create",
+              "api/clients/retrieve",
+              "api/clients/update",
+              "api/clients/accounts"
+            ]
+          },
+          {
+            "group": "Loans",
+            "pages": [
+              "api/loans/overview",
+              "api/loans/products",
+              "api/loans/accounts",
+              "api/loans/transactions",
+              "api/loans/schedule"
+            ]
+          },
+          {
+            "group": "Savings",
+            "pages": [
+              "api/savings/overview",
+              "api/savings/products",
+              "api/savings/accounts",
+              "api/savings/transactions"
+            ]
+          },
+          {
+            "group": "Accounting",
+            "pages": [
+              "api/accounting/overview",
+              "api/accounting/chart-of-accounts",
+              "api/accounting/journal-entries",
+              "api/accounting/closures"
+            ]
+          },
+          {
+            "group": "Reports",
+            "pages": [
+              "api/reports/overview",
+              "api/reports/run",
+              "api/reports/custom"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "api/admin/users",
+              "api/admin/roles",
+              "api/admin/permissions",
+              "api/admin/codes",
+              "api/admin/configurations"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDKs",
+        "groups": [
+          {
+            "group": "Client Libraries",
+            "pages": [
+              "sdks/overview",
+              "sdks/java",
+              "sdks/code-generation"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Client and group management",
+    "Loan products and origination",
+    "Savings and deposit accounts",
+    "Multi-currency support",
+    "Double-entry accounting",
+    "Advanced payment allocation",
+    "Progressive loan schedules",
+    "Batch processing and COB",
+    "Multi-tenancy support",
+    "Comprehensive REST API",
+    "Event-driven architecture",
+    "Flexible reporting"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/clients",
+    "GET /api/v1/clients/{clientId}",
+    "POST /api/v1/loans",
+    "GET /api/v1/loans/{loanId}",
+    "POST /api/v1/savingsaccounts",
+    "GET /api/v1/savingsaccounts/{accountId}",
+    "POST /api/v1/journalentries",
+    "GET /api/v1/journalentries",
+    "GET /api/v1/runreports/{reportName}",
+    "POST /api/v1/authentication",
+    "GET /api/v1/codes",
+    "GET /api/v1/users",
+    "POST /api/v1/loanproducts",
+    "POST /api/v1/savingsproducts",
+    "GET /api/v1/glaccounts"
+  ]
+}
